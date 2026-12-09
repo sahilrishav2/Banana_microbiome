@@ -1,0 +1,7 @@
+Sample,Condition,Study,Region,Variety
+Sample_N1,Normal,Shen_2022,China,M. acuminata
+Sample_N2,Normal,Shen_2022,China,M. acuminata
+Sample_N3,Normal,Wang_2024,China,M. acuminata
+Sample_D1,Disease,Shen_2022,China,M. acuminata
+Sample_D2,Disease,Wang_2024,China,M. acuminata
+Sample_D3,Disease,Wang_2024,China,M. acuminata
