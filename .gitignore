@@ -1,0 +1,30 @@
+# Raw and trimmed sequencing reads
+*.fastq
+*.fastq.gz
+*.fastq.bz2
+*.fq
+*.fq.gz
+*.fq.bz2
+*.sra
+
+# Alignments and Bowtie2 host indices
+*.sam
+*.bam
+*.bai
+*.bt2
+*.bt2l
+*.bowtie2.bz2
+
+# Large intermediate directories
+results/01_raw_sra/
+results/02_fastp/
+results/03_host_removed/
+results/05_humann/*/
+
+# R and OS temporary files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+__pycache__/
